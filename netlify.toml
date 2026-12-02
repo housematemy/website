@@ -1,0 +1,8 @@
+# Netlify build settings. Cloudflare Pages uses the same values:
+#   Build command: node build.mjs   Output directory: dist
+[build]
+  command = "node build.mjs"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"

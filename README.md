@@ -1,11 +1,84 @@
-<!-- AUTO-GENERATED-CONTENT:START (STARTER) -->
-<p align="center">
-  <a href="https://www.housemate.my">
-    <img alt="Gatsby" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAN8AAAAwCAYAAACR6697AAAACXBIWXMAAAHfAAAB3wGoGAANAAAAGXRFWHRTb2Z0d2FyZQB3d3cuaW5rc2NhcGUub3Jnm+48GgAACH9JREFUeJztnXusFcUZwH97uSi9ID4KPuMbEA1i1Jpb8VajBmvrI1pRYw1BsahRY6zXaLU1aNFWRVppa8RH66ONRis+o+ALtVEkNRIf7fWJIqgR41sucBHu8Y/vHJkzM7s7Z8/Zs+L5fsnmnpmdmf3u7n47M9/3zW5UupoS6y8f010aXrQQipKFtqIFUJRWRZVPUQpClU9RCqLdyYlYAbzWfFGCGE2JjqKFUJRG4CofvMa5pb2bLkkIM6L/AvsULYaiNAIddipKQajyKUpBqPIpSkH45nwus6ORRByYsyzVRDzF0aU3mnpMRWkiYcoH4yhxfa6S2PQzGVDlU7636LBTUQpClU9RCkKVT1EKInTO5+MOIp5qiBQlDgB+2ZC2/FwATLLyxgJrPGU3AeZbebOAvwQcZzdgMrAjsBHwMfAicAPweUD9x4BtjPT/gWNjynYDpxjplUBScMS2wKnI/90BfAW8BPwLWBRTpxP4R6rU1cwHphjpQ4BrjPRXwH74z73NPGBLIz0JeD6lzhTg10Z6AXJNfNwPjAiQw8fbwBHl35sDT9ZY/416lG8+vyjdUEf9dcyOBpCv8nUBu1p5cb3+YE/ZfUlWvrOBSxHFtTkBuBIxHp2Mq9gm46AqfG5YSllTzrilYaOAB4BdPPuOBi4BlpTltGXbCXmg1MKGVno33PN5PdUPDh/TwLGw70C68k2l+gE2Grk+yz1l98d/zULY1vi9CbWfp6102FkfHUjvNJP0izgKeBa4Lm+hDA4DevArnsl2wDPA6blLJJxE9c1rMxQ4P0O7I6lWPIAI+G2GtnJHlS877cjQo9Yn3unAnY0Xx2Ez4B5gQGD5CLi2XC9v2hDZ4rgX2CBDu1fE5J+Uoa3cqWfY2erMA7aI2dcL9CHzvoGe/cchc4RZ+YgGwHTcG3glMgRdAowBDqJ6mHgt8GlKuzOA1xP2vxUo34+Ao4D7rPzOslxZ+FlM/pbIQ7LHyr8cGcracnVaeXOQB63J0hRZ7gIeT9j/oSpfNn4M/MSTvwg4kuqLPAkZav7AKjudfJWvy0r3Izfhl0ZeO/AwMB6Zl/4moN05wBONEBC4CVf5knrEJCbgnmOTPyDKbnK1p9xUXOW7KYNcC4AbkwrosDMbMz15ryCWM/vpeisy5+qz8ocApzVetG+xDR9tiKXTZA1ijdyXMMVrND8E/mikLwC2ztjW76z0Wiv904zt5oYqXzb2sNL9iOUsjqX4b27b/dFIfMOip5FeayIwyMhfkKMcaXQjxqohwO8ztjEE2N3Ku8pKDyJfi3rNtLLyLQdWe7bFKfWG4fYqPaT78a7BfRqPChE0IzM8eW3IfOo2YAXwLvA35OYNZS7+87YaGZ6lUUIeVhUGAncjRihzjrq6BpmmUn0vr0F6wi+sclksqFmZTvx5mgutrXwDY7a0ebDPuhkaAG4raJ6vxLiPZJ9ihLgYzgQ+Ay4MbLed+HOX5Jc0j2u7Ww7GNZZcEigPuCOI5xEFn2Pl`j0XcGM1gAPHnaTi0tvJlxWe67/fk+bAd4VGdsqSxH2J1S3s3aztikLCHanlxFrDMyjPPxStIbxjCWMo3s0HFkGLPAyPg4sB2c0eVr3ZsgwqEhyhtbKV765QlhOOB7ZHe5v2Ust2k+/lWIkN237YkUKYOxDrpYy3SCw4ObMv27a1knWVyEfChtX9iYLv10kf8eVoMre3nOwT/vGI48O+EesuAr6n2341BJvSrEuqdjOvzs31HdryjPbc0sSNq4nrfQYjx5Yzy1lGW5Swk9MqkDYmLTOodjqB+V8NGSETNg6yLj6xwFfKQ2D6wrYOtdD/wnJG2fZ1bIL3ly4HtZ+VC4M9JBVq553s6ZnsuqVIZu/drBx5KKD8U+Ksn3450sR3cQ4GdY9q03+Lm60UfB16l+jqvQJzpu8bINDLmeI2kMgI4rixPhSXAReXfIT3fFFzlGoz4YSubrye/PFjSHGll5asHn9XsIMRkbxsdDkCsivbNtArXX7jQ0+5/cI0EjyK9h4lt9JmF9Ao7IBEpvmic2z15aZEbjaBy361CFOjr8m/T6BIyHz434/HHZ6zXUFp52FkPjyLLcWx/XyfwEbKUqBd56sZZ16bhDjPPQVYamDfe1uX2XkCGyXviKh7IfK3CeVQ78EcA7yHWz7nl33vgD6R+OEbeCoeT3Dv2Av9MacPkdvwPgTSG4QaMr8a/VKmNar/mhoiF9NYMxw1lHDL/jEWVLztdyE1sG1EiZN6Y9PWkeYh10WYp8HfgV1b+QGQIFccTSA9ZYTFi4TSVuB0JBEgKBviA9HVp56TsX0ttypeVabi943a4VlQQ5euj+n7vJl/lm0C8UelboZRsLEec5O/VWG8OrpHAZArwSA3tvYwYj0zuBk7Edeon0Ye7fu67zPFW+m38igdihLHXAY4h+1q+hqDKVx8fIVa5GbixmzbLkFXpPw9o91Bk1flnCWV6gcuQ4aPP0nkHYqxZSLqf73+IAWZ9eVtcF7CplZcWXWMbWSIkMqYw6hl2juOeqJYQoCTsCPxG8wyu1TDONN+LWAhNkiyg/cgc6zxEsSYiCzqHItbLHiSEq9aPz9xY3jqRaPwRyPV6B+k9Hwto413k1RKbI8rchcxDNwA+QeatM8vlfLyFLBauBTukqwf3fNplfHzgqbe4/Hcfa98a/OF0Jg8h19Hs7ewpA8hrP+z/+Z2Utj/31Eklcr5MG7HQ+VDK7GgScEutjddFiclMKN1cled+KEW/TKust+iwU1EKQpVPUQpClU9RCiLU4DKfKNdV1y5tPNvU4ylKkwlTvmNKbwJv5iuKorQWOuxUlIJQ5VOUglDlU5SC8M35RvOn6IWmSxJCxOjUQClFWU9wla9EB7BX80VRlNZCh52KUhCqfIpSEKp8ilIQ3wAwYZi8c2H5CgAAAABJRU5ErkJggg==" />
-  </a>
-</p>
-<h1 align="center">
-  Housemate Website
-</h1>
+# Housemate website
 
-This is a readme for Housemate's Website
+The website for [housemate.my](https://www.housemate.my): services, store, online bookings and guides.
+
+It's a static site with **no dependencies**. A small Node script turns the page templates and Markdown guides into plain HTML in `dist/`. There's nothing to install and nothing to keep updated, and it runs on Netlify, Cloudflare Pages or any static host.
+
+## Run it on your computer
+
+You need [Node.js](https://nodejs.org) 18 or newer.
+
+```bash
+node dev.mjs        # preview at http://localhost:4321, rebuilds when you save
+node build.mjs      # build the site into dist/
+npm run check       # build, then check every internal link
+```
+
+## Where to change things
+
+| To change | Edit |
+| --- | --- |
+| Prices, payment links, services, contact details, hours, team, projects, reviews | `site.config.mjs` |
+| Guides | `src/content/guides/*.md` (one file per guide) |
+| Privacy policy, terms, shipping and returns, warranty | `src/content/legal/*.md` |
+| Page layouts and wording | `src/pages/*.mjs` |
+| Header and footer | `src/layout.mjs` |
+| Styles | `public/assets/site.css` |
+| Images | `public/assets/images/` |
+
+Anything left as `null` in `site.config.mjs` is hidden, or shown as "Price on request". Projects and reviews only appear once you add real ones.
+
+## Writing a guide
+
+Create a file in `src/content/guides/`. The file name becomes the URL, so `fix-wifi-dead-zones.md` becomes `/guides/fix-wifi-dead-zones/`.
+
+```markdown
+---
+title: How to fix WiFi dead zones in a Malaysian home
+description: One or two sentences shown in search results and on the guides page.
+published: 2026-12-03
+updated: 2026-12-10
+category: WiFi and networking
+---
+
+Opening paragraph that answers the question straight away.
+
+## A section heading (these make the table of contents)
+
+Text with **bold**, *italics* and [links](/services/).
+
+- Bullet lists
+1. Numbered steps
+
+| Tables | work |
+| --- | --- |
+| like | this |
+
+> [!TIP]
+> A tip box. Also available: [!NOTE] and [!WARNING].
+```
+
+Add `draft: true` to the front matter to keep a guide off the site while you work on it.
+
+## Taking payments with HitPay
+
+1. In the HitPay dashboard, create a **payment link** for each fixed-price item (for example, the WiFi health check, or the home server).
+2. Set the link's redirect URL to `https://www.housemate.my/thank-you/`.
+3. Paste the link into `hitpayLink` for that item in `site.config.mjs`, and set its `price`.
+
+The home server shows a **Buy now** button once it has both a price and a payment link. Bookable services show a **Pay for this visit** button on the booking page.
+
+## Deploying
+
+**Netlify:** already configured in `netlify.toml` (build command `node build.mjs`, publish directory `dist`).
+
+**Cloudflare Pages:** create a project from this repository with:
+- Build command: `node build.mjs`
+- Build output directory: `dist`
+- Environment variable: `NODE_VERSION` = `20`
+
+`public/_redirects` (old URLs) and `public/_headers` (security headers) work on both hosts.
+
+## Before going live
+
+The build prints a warning for each `[to confirm: ...]` left in the policy pages. These are business decisions (return window, warranty length, cancellation rules) to fill in and have checked before the site takes payments. Also add the business address in `site.config.mjs`.
