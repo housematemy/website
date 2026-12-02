@@ -1,0 +1,7 @@
+# Old URLs from the previous site. Works on Netlify and Cloudflare Pages.
+/home-server       /store/home-server/   301
+/home-server/      /store/home-server/   301
+/integrations      /store/home-server/#integrations   301
+/integrations/     /store/home-server/#integrations   301
+/get-started       /contact/   301
+/get-started/      /contact/   301
